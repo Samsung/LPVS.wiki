@@ -54,7 +54,7 @@ The TSC is responsible for:
 | Oleg Kopysov      | o.kopysov@samsung.com    | Maintainer |
 | Mykola Rudyk      | m.rudyk@samsung.com      | Developer  |
 | Oleg Konoval      | o.konoval@samsung.com    | Developer  |
-| Vasyl Kerimov     | v.kerimov@samsung.com    | Developer  |
+| Tetiana Naumenko  | t.naumenko@samsung.com   | Developer  |
 | Taras Drozdovskyi | t.drozdovsky@samsung.com | Developer  |
 
 ## Voting/Approving
