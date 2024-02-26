@@ -27,9 +27,9 @@ Error: Process completed with exit code 1.
 When preparing a Pull Request, you can run a command that will check and correct the coding style.
 
 ```
-java -jar google-java-format-1.18.1-all-deps.jar --aosp --skip-javadoc-formatting --skip-reflowing-long-strings --skip-sorting-imports --replace -i $(git ls-files|grep \.java$)
+java -jar google-java-format-1.20.0-all-deps.jar --aosp --skip-javadoc-formatting --skip-reflowing-long-strings --skip-sorting-imports --replace -i $(git ls-files|grep \.java$)
 ```
 
-Download [google-java-format-1.18.1-all-deps.jar](https://github.com/google/google-java-format/releases/download/v1.18.1/google-java-format-1.18.1-all-deps.jar).
+Download [google-java-format-1.20.0-all-deps.jar](https://github.com/google/google-java-format/releases/download/v1.20.0/google-java-format-1.20.0-all-deps.jar).
 
 More information about using the [`google-java-format`](https://github.com/google/google-java-format) 
