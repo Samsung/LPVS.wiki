@@ -1,4 +1,4 @@
-![License Pre-Validation Service (LPVS)](https://github.com/Samsung/LPVS/blob/main/lpvslogo.png)
+![License Pre-Validation Service (LPVS)](https://github.com/Samsung/LPVS/blob/main/doc/docs/img/lpvs-light.png)
 
 ## Introduction
 Open-source code [refers](https://en.wikipedia.org/wiki/Open-source_software) to software that is freely available for use, study, modification, and distribution, subject to meeting the conditions of the corresponding license. Failure to comply with the license conditions can lead to legal disputes, financial liabilities, the requirement to disclose intellectual property, and reputational damage.
